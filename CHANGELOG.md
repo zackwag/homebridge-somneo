@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.4](https://github.com/zackwag/homebridge-somneo/compare/v1.8.3...v1.8.4) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#77](https://github.com/zackwag/homebridge-somneo/issues/77)) ([4aba558](https://github.com/zackwag/homebridge-somneo/commit/4aba5580bd075219e4d16dc394bbd405f4d3f389))
+* **deps:** bump follow-redirects from 1.16.1 to 1.16.3 ([#79](https://github.com/zackwag/homebridge-somneo/issues/79)) ([bcc831b](https://github.com/zackwag/homebridge-somneo/commit/bcc831b86ecbbc5f6e83734784f2697bb3bd8740))
+
 ## [1.8.3](https://github.com/zackwag/homebridge-somneo/compare/v1.8.2...v1.8.3) (2026-10-20)
 
 
