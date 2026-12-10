@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.5](https://github.com/zackwag/homebridge-somneo/compare/v1.8.4...v1.8.5) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump axios from 1.20.0 to 1.22.0 in the production group ([#84](https://github.com/zackwag/homebridge-somneo/issues/84)) ([568e8fd](https://github.com/zackwag/homebridge-somneo/commit/568e8fd6cb503623856b18f85b3ecdef1187a0be))
+
 ## [1.8.4](https://github.com/zackwag/homebridge-somneo/compare/v1.8.3...v1.8.4) (2026-12-05)
 
 
