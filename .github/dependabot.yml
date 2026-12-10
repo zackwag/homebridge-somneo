@@ -1,0 +1,35 @@
+version: 2
+updates:
+  # Commit prefixes follow release impact: release-please cuts a release for
+  # chore, but not for build or ci. Runtime dependencies ship in the published
+  # package, so they release; dev dependencies and workflow actions don't.
+  #
+  # Minor and patch updates are grouped per ecosystem and dependency type, so
+  # each group keeps one prefix and a week's updates run CI once per group
+  # rather than once per package. Major updates still get their own PR.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore"
+      prefix-development: "build"
+      include: "scope"
+    groups:
+      production:
+        dependency-type: "production"
+        update-types: ["minor", "patch"]
+      development:
+        dependency-type: "development"
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci"
+      include: "scope"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
