@@ -11,6 +11,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # ts-jest (<7) and typescript-eslint (<6.1) don't support TypeScript 7
+      # yet. Drop this once both do.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     commit-message:
       prefix: "chore"
       prefix-development: "build"
