@@ -18,6 +18,12 @@ jobs:
       - name: Create / update release PR, or tag + publish a GitHub Release
         id: release
         uses: googleapis/release-please-action@v5
+        with:
+          # A personal token, not GITHUB_TOKEN: GitHub doesn't start other
+          # workflows for releases or PRs made with GITHUB_TOKEN, so a
+          # workflow on `release` or a tag push would never run, and the
+          # release PR's required checks would never report.
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
 
   publish-npm:
     needs: release-please
