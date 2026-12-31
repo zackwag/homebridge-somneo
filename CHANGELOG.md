@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.6](https://github.com/zackwag/homebridge-somneo/compare/v1.8.5...v1.8.6) (2026-12-31)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump axios from 1.22.0 to 1.23.0 in the production group ([#96](https://github.com/zackwag/homebridge-somneo/issues/96)) ([33f7ae6](https://github.com/zackwag/homebridge-somneo/commit/33f7ae6bdb12f89b6abe137f4c550fa73a926d86))
+* **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([#99](https://github.com/zackwag/homebridge-somneo/issues/99)) ([111ce98](https://github.com/zackwag/homebridge-somneo/commit/111ce988d92a39c95553f530576e19ad86281261))
+
 ## [1.8.5](https://github.com/zackwag/homebridge-somneo/compare/v1.8.4...v1.8.5) (2026-12-10)
 
 
